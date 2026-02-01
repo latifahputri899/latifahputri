@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Latifah Putri Angelia Lubis</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f2f2f2;
+      color: #333;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #2c2c2c;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff6f91;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #ff6f91;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 16px;
+      border: none;
+      background-color: #ff6f91;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e85b7e;
+    }
+
+    footer {
+      background-color: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Latifah Putri Angelia Lubis</h1>
+    <p>Pelajar SMKN 1 Nganjuk | Jurusan Pengembangan Gim</p>
+  </header>
+
+  <nav>
+    <a href="#about">Tentang</a>
+    <a href="#skills">Keahlian</a>
+    <a href="#projects">Proyek</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+
+  <section id="about">
+    <h2>Tentang Saya</h2>
+    <p>
+      Saya adalah siswi SMKN 1 Nganjuk jurusan Pengembangan Gim.
+      Saya tertarik pada pembuatan game, desain visual, dan pengembangan web sederhana.
+      Saya terus belajar untuk mengembangkan kreativitas dan kemampuan di bidang teknologi.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Keahlian</h2>
+    <ul>
+      <li>HTML & CSS Dasar</li>
+      <li>JavaScript Dasar</li>
+      <li>Dasar Pengembangan Gim</li>
+      <li>Desain UI Sederhana</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Proyek</h2>
+    <div class="card">
+      <h3>Website Portfolio</h3>
+      <p>Website portofolio sederhana menggunakan HTML, CSS, dan JavaScript.</p>
+      <button onclick="showInfo()">Lihat Detail</button>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Kontak</h2>
+    <p>Email : eelliaaaarl@gmail.com</p>
+    <p>Instagram : @g_ggefy</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Latifah Putri Angelia Lubis</p>
+  </footer>
+
+  <script>
+    function showInfo() {
+      alert("Ini adalah website portfolio sederhana Latifah Putri Angelia Lubis 🎮✨");
+    }
+  </script>
+
+</body>
+</html>
